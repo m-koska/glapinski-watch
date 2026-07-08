@@ -1,0 +1,10 @@
+project:
+  type: default
+
+format:
+  gfm:
+    toc: true
+    number-sections: true
+    df-print: tibble
+    code-fold: false
+    code-tools: false

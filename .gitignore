@@ -1,0 +1,15 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+/.quarto/
+**/*.quarto_ipynb
+stopwords.txt
+data/rds/
+polish-pdb*
+
+#python
+
+.idea
+.venv
+data/mp3/
